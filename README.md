@@ -2,4 +2,7 @@ This mod aims to expand on the pillager system by adding new biomes, Pillager ty
 Download the mods and find out. Link: https://drive.google.com/file/d/1ionPjIY38yGhFYXRW37R0fOG7rL3HDAe/view?usp=sharing (I wont be working as much on this mod since school is starting and I have to focus on that too. But ill still be putting as much effort if not more into it just wont have as much time)
 
 
+[ABONDED. making more balanced, grounded mod. will still aim for the same ideas just in diffrent approaches. also i have been having major technical difficulties. i switched to linux for a more stable system only to get bombarded with errors left and right. also all this time has given me alot to think about. i dont want this to just be creative play i want survival too. thats the main reason i decided to make a difrent mod and restart from scratch. im switching back to windows as of mat 25 2026. i plan on updating this mod alot during the summer. but first i have to get all of the base stuff seup like the actual template then some items, recipes and stuff. so yeah thats the news. ill be commiting to this project most likeley tommorow aka 25 may so yeah i guess im out see yall then... PS: i know probally no one is following this but im still "documenting" it... LMFAO]
+
+
 NOTE: This mod is in pre-alpha stage so dont expect crazy stuff like some other mods. ALSO it is my first ever mod and the textures dont look that good. If anybody wants to help me create the textures for free, feel free to ask.
